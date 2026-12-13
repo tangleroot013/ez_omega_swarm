@@ -1,5 +1,9 @@
-.venv/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.ruff_cache/
+dl/
+bin/
+build_dir/
+staging_dir/
+logs/
+tmp/
+.config
+*.bin
+*.img
